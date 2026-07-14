@@ -1,0 +1,26 @@
+# Vivado generated output
+.Xil/
+*.jou
+*.log
+*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+vivado_project/
+vivado_fpga_project/
+
+# Questa/ModelSim generated output
+work/
+transcript
+vsim.wlf
+*.wlf
+wlft*
+modelsim.ini
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+*.swp
